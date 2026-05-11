@@ -25,6 +25,8 @@ https://wokwi.com/projects/450110275244489729
 
 ![Demo](images/demo.png)
 
+https://github.com/user-attachments/assets/76df41ea-21dd-4d66-9431-09f30afc6664
+
 ## Project Structure
 
 ```text id="m1gxu8"
