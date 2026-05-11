@@ -23,7 +23,7 @@ https://wokwi.com/projects/450110275244489729
 
 ## Preview
 
-![Demo](images/wowki stimulator image.png)
+![Demo](images/demo.png)
 
 ## Project Structure
 
