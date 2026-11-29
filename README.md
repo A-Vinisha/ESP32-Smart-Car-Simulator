@@ -1,4 +1,4 @@
-# ESP32 Smart Car Simulator 🚗
+# ESP32 Smart Car Simulator 
 
 A smart car control prototype built on the ESP32 and simulated in Wokwi, developed as a first-semester embedded systems project.
 
